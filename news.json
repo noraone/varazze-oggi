@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:42:07.975968+00:00",
+ "updated": "2027-01-01T20:50:01.127479+00:00",
  "items": [
   {
    "title": "Allerta arancione, la cronaca della giornata in Liguria",
@@ -16,6 +16,22 @@
    "source": "Tu Futbolero",
    "category": "Sport",
    "published": "2026-12-31T23:59:29+00:00"
+  },
+  {
+   "title": "Derthona-Celle Varazze: pronostico, formazioni e diretta",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQzRCMlhzeDMtamYyUnQwZmtkcW1EY1FOcjAySlJsaEVnT1pmSGFNWVJIelduTFJXT3g3dl9XNzlLOTV3MWhIVDZtdXZUNm1wel9FVzNIamhuRy1HdW5xeDZBZXI3MzdQRERweXNSTkh2Z3FnSU9DNG13TEt6SzF0R3JnVmR1bGs?oc=5",
+   "source": "Eventi e News",
+   "category": "Sport",
+   "published": "2026-12-31T21:18:40+00:00"
+  },
+  {
+   "title": "Tutti nelle Langhe per giocare a basket, vincono i genovesi e i saviglianesi",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDJDM1Z0TTZBRE8ydUE1blk3SzJfOUdWTHdwN2JkQTJ0Qk5CZTZyVmVRSHI4WldNT1RyOHJxMGliTmxtYWNFYmtfaXJORW5GWVgyekM2X0wtaHlZR0tXNFhqT3kwZXNMalVwS1d3UDFCOV9ONDBDVlRTYmdZRWI0aFV1Z3NwRWVLZTVSZi1Ga0dfN1JvNW8tZUN5NFc2M0w5SmZQZE9oa1BKbkltenZGLWlzd0x5RG94eFllVEU1bFZiQ1p6LWQ3dU5PMA?oc=5",
+   "source": "Unione Monregalese",
+   "category": "Sport",
+   "published": "2026-12-31T19:00:00+00:00"
   },
   {
    "title": "Atletica Arcobaleno Savona un 2026 di soddisfazioni",
@@ -138,6 +154,14 @@
    "published": "2026-12-31T10:20:15+00:00"
   },
   {
+   "title": "Atletica Arcobaleno, va in archivio un ottimo 2026",
+   "summary": "Ed è prossima una nuova stagione densa di sfide e buone prospettive",
+   "url": "https://www.ivg.it/2026/12/atletica-arcobaleno-va-in-archivio-un-ottimo-2026/",
+   "source": "IVG",
+   "category": "Sport",
+   "published": "2026-12-31T09:56:52+00:00"
+  },
+  {
    "title": "Il maltempo cambia il Capodanno a Varazze: confermato il concerto, rinviati cimento e spettacolo dei droni",
    "summary": "Variazioni nel programma dei festeggiamenti di inizio anno a causa delle avverse previsioni meteorologiche",
    "url": "https://www.ivg.it/2026/12/il-maltempo-cambia-il-capodanno-a-varazze-confermato-il-concerto-rinviato-cimento-e-spettacolo-dei-droni/",
@@ -216,30 +240,6 @@
    "source": "Cronache Ponentine",
    "category": "Eventi",
    "published": "2026-12-30T15:21:29+00:00"
-  },
-  {
-   "title": "Fuochi d'artificio a Borghetto Santo Spirito: luci e colori per Capodanno",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM1N4Um9FUjF5VlUtdkZIWnZoUkZYM19DQVZlMTRmakQ2alNDMnZlLUNrUHZJSTJFUkRzU0g0bUNqUGV1WUFpdG9fLXJoWkthaW01Mjg5N2RlYU1GZVFtTW1YOFM3MnozQk5vdWNla2ZWdm5BTWJHVTliZ1FPTmc0MFJLRkRWQUJUMzB3YUxTTVRwSloyTlRUYUVkaWRkcDVmVHdXMVd2MFpKQzZKQ3NHSnNUTzVTLTZs?oc=5",
-   "source": "Mentelocale",
-   "category": "Attualità",
-   "published": "2026-12-30T14:05:46+00:00"
-  },
-  {
-   "title": "Varazze saluta il 2027 con il cimento invernale e lo spettacolo dei droni",
-   "summary": "L'appuntamento è alle 10 alla spiaggia libera attrezzata comunale \"Beachcletta\" (Ponente Teiro)",
-   "url": "https://www.ivg.it/2026/12/varazze-saluta-il-2027-con-il-cimento-invernale-e-lo-spettacolo-dei-droni/",
-   "source": "IVG",
-   "category": "Eventi",
-   "published": "2026-12-30T11:06:27+00:00"
-  },
-  {
-   "title": "Capodanno 2027 a Savona con Eugenio in Via Di Gioia e dj set",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaG5rQ1RlMEJqQWwxa2Q5S2hoNk1aazR5UF9UTnd4WnV3VUVYcno1M1NXLUxpenRPenY4dFM0MUoxU1N4UFprZFk4WkxyWW1VUVNXWkx0Q1VhSUEtY2QwbVNQT2dOZGNycjlFbmZrRlN0TFBWcjhnMURLQ1c3M1VWdVo3bDg3Q014RkVZWVA2UHRVaVBsLW9oVXdaN0plOC1MekViWU1iaTg?oc=5",
-   "source": "Mentelocale",
-   "category": "Attualità",
-   "published": "2026-12-30T09:24:36+00:00"
   }
  ]
 }
